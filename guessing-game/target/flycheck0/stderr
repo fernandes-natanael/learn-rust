@@ -1,5 +1,1 @@
-    Checking libc v0.2.192
-    Checking getrandom v0.4.4
-    Checking rand v0.10.5
-    Checking guessing-game v0.1.0 (/home/ntl/workspace/learn-rust/guessing-game)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.08s
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.01s
